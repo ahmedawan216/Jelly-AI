@@ -60,7 +60,7 @@ export default function ChatInput({ onSend, onSpeak, streaming }) {
           value={input}
           onChange={(e) => setInput(e.target.value)}
           onKeyDown={handleKeyDown}
-          placeholder="Message NEXUS…"
+          placeholder="Message Jelly…"
           rows={1}
           className="flex-1 bg-transparent text-text text-sm font-body placeholder:text-muted resize-none focus:outline-none leading-relaxed py-1 max-h-[200px] overflow-y-auto"
           style={{ scrollbarWidth: "thin" }}
